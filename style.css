@@ -37,6 +37,7 @@ h3 { margin: 0 0 7px; font-size: 17px; line-height: 1.45; font-weight: 600; }
 .contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; font-size: 15px; }
 .funding { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--rule); }
 .funding p { margin: 0; }
+.funding p + p { margin-top: 14px; }
 .portrait { position: relative; width: 200px; height: 200px; overflow: hidden; border-radius: 50%; background: #ece7d5; }
 /* Frame the exact supplied photo inside its screenshot; no generative retouching. */
 .portrait img { position: absolute; width: 157.9411765%; max-width: none; height: auto; left: -15%; top: -28.2352941%; }
